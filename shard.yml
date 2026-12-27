@@ -1,0 +1,10 @@
+name: ara4963
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Design Stationery Guide — Interactive design stationery guide with educational guidance, myths and truths and FAQs (ARA 4963, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4963:
+    main: src/main.cr
